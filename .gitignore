@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+.env
+
+# Docker
+*.tar
+docker-compose.override.yml
+
+# VSCode / editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# AWS creds (prevent accidental commit)
+.aws/
